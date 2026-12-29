@@ -1,0 +1,11 @@
+build/
+install/
+log/
+
+/bags/
+*.mcap
+*.db3
+*.bag
+
+__pycache__/
+*.pyc
