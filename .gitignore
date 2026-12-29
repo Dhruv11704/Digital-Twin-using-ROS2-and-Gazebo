@@ -2,11 +2,6 @@
 .git_backup/
 
 
-/bags/
-*.mcap
-*.db3
-*.bag
-
 
 build/
 install/
@@ -19,10 +14,6 @@ __pycache__/
 install/
 log/
 
-/bags/
-*.mcap
-*.db3
-*.bag
 
 __pycache__/
 *.pyc
